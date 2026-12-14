@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.cart-container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 600px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.total-price-box {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #eef2f7;
+  border-radius: 8px;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.item-info h3 {
+  margin: 0 0 5px 0;
+}
+
+.unit-price {
+  display: inline;
+  font-weight: bold;
+  color: #555;
+}
+
+.quantity-controls,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.2rem;
+}
+
+i {
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    color 0.15s ease;
+}
+
+i:hover {
+  transform: scale(1.15);
+}
+
+.fa-trash-alt {
+  color: #d9534f;
+}
+
+.fa-heart {
+  color: #ccc;
+}
+
+/* Toggled via JavaScript when liked */
+.fa-heart.liked {
+  color: #e63946;
+}

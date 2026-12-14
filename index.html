@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart - DOM Project 1</title>
+  <!-- Font Awesome for the +, -, trash, and heart icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cart-container">
+    <h1>Shopping Cart</h1>
+
+    <!-- Total Price Display -->
+    <div class="total-price-box">
+      <span>Total Price: </span>
+      <span class="total">0</span> $
+    </div>
+
+    <!-- Cart Items List -->
+    <div class="list-products">
+      
+      <!-- Item 1 -->
+      <div class="card">
+        <div class="item-info">
+          <h3>Baskets</h3>
+          <p class="unit-price">100</p><span> $</span>
+        </div>
+        <div class="quantity-controls">
+          <i class="fas fa-plus-circle"></i>
+          <span class="quantity">0</span>
+          <i class="fas fa-minus-circle"></i>
+        </div>
+        <div class="actions">
+          <i class="fas fa-trash-alt"></i>
+          <i class="fas fa-heart"></i>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="card">
+        <div class="item-info">
+          <h3>Socks</h3>
+          <p class="unit-price">20</p><span> $</span>
+        </div>
+        <div class="quantity-controls">
+          <i class="fas fa-plus-circle"></i>
+          <span class="quantity">0</span>
+          <i class="fas fa-minus-circle"></i>
+        </div>
+        <div class="actions">
+          <i class="fas fa-trash-alt"></i>
+          <i class="fas fa-heart"></i>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="card">
+        <div class="item-info">
+          <h3>Bag</h3>
+          <p class="unit-price">50</p><span> $</span>
+        </div>
+        <div class="quantity-controls">
+          <i class="fas fa-plus-circle"></i>
+          <span class="quantity">0</span>
+          <i class="fas fa-minus-circle"></i>
+        </div>
+        <div class="actions">
+          <i class="fas fa-trash-alt"></i>
+          <i class="fas fa-heart"></i>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
